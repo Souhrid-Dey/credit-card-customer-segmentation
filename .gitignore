@@ -1,5 +1,23 @@
+# Python and Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Project Internal / Institute / Drafts & Working Files
 .institute/
 .drafts/
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
+.scratch/
+
+# Operating System & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
